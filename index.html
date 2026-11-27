@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assembleia de Deus no Humaitá | Vila do V – Porto Acre/AC</title>
+  <meta name="description" content="Assembleia de Deus no Humaitá, presidida pelo Pastor Maurílio Borges. Vila do V, Porto Acre – Acre.">
+
+  <!-- Aplica o tema salvo antes de renderizar (evita "piscar" ao carregar) -->
+  <script>
+    (function () {
+      var salvo = localStorage.getItem('tema');
+      var tema = salvo || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro');
+      document.documentElement.setAttribute('data-tema', tema);
+      // Liga as animações de entrada (desligadas para quem prefere menos movimento)
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('animar');
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+</head>
+<body>
+
+  <!-- ========== CABEÇALHO ========== -->
+  <header class="cabecalho">
+    <div class="container cabecalho__conteudo">
+      <a href="#inicio" class="marca">
+        <img class="marca__logo" src="img/logo-pequena.webp" alt="" width="44" height="44">
+        <span class="marca__nome">Assembleia de Deus<br>no Humaitá</span>
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <a href="#sobre">A igreja</a>
+        <a href="#cultos">Cultos</a>
+        <a href="projetos.html">Projetos</a>
+        <a href="#localizacao">Como chegar</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="cabecalho__acoes">
+        <button class="botao-tema" id="botaoTema" type="button" aria-label="Alternar modo claro/escuro">
+          <svg class="icone-sol" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+          <svg class="icone-lua" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="botao-menu" id="botaoMenu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== INÍCIO ========== -->
+    <section class="abertura" id="inicio">
+      <div class="container abertura__grade">
+        <div class="abertura__texto">
+          <p class="abertura__local">Vila do V · Porto Acre, Acre</p>
+          <h1>Uma igreja de portas abertas na Vila do V.</h1>
+          <p class="abertura__lead">
+            Somos a Assembleia de Deus no Humaitá. Se você procura um lugar para
+            congregar com sua família, venha nos visitar em um dos nossos cultos.
+          </p>
+          <div class="abertura__acoes">
+            <a href="#cultos" class="botao">Ver horários</a>
+            <a href="#localizacao" class="link-seta">Como chegar</a>
+          </div>
+        </div>
+
+        <div class="abertura__lado">
+          <img class="abertura__selo" src="img/logo.webp" width="640" height="640"
+               alt="Selo da Igreja Evangélica Assembleia de Deus – Projeto Humaitá (IEADEPH)">
+          <blockquote class="versiculo">
+            <p>Alegrei-me quando me disseram: Vamos à casa do Senhor.</p>
+            <cite>Salmos 122:1</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SOBRE ========== -->
+    <section class="secao" id="sobre">
+      <div class="container secao__grade">
+        <header class="secao__cabeca revelar">
+          <h2>A igreja</h2>
+        </header>
+
+        <div class="sobre">
+          <div class="sobre__texto revelar">
+            <p class="sobre__abre">
+              A Assembleia de Deus no Humaitá fica na Vila do V, em Porto Acre.
+              Existimos para anunciar o Evangelho de Jesus Cristo, acolher as
+              famílias e servir à nossa comunidade.
+            </p>
+          </div>
+
+          <figure class="pastor revelar">
+            <div class="pastor__foto">
+              <picture>
+                <source srcset="img/pastor.webp" type="image/webp">
+                <img src="img/pastor.jpg" width="640" height="800" loading="lazy"
+                     alt="Pastor Maurílio Borges, de terno cinza, abraçado à Missionária Solange Santos, de vestido vermelho, diante de um painel de flores coloridas.">
+              </picture>
+            </div>
+            <figcaption>
+              <strong>Pr. Maurílio Borges e Miss. Solange Santos</strong>
+              Pastor presidente e sua esposa
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CULTOS ========== -->
+    <section class="secao secao--tinta" id="cultos">
+      <div class="container secao__grade">
+        <header class="secao__cabeca revelar">
+          <h2>Cultos</h2>
+          <p>Todos são bem-vindos. Não é preciso avisar antes de vir.</p>
+        </header>
+
+        <table class="agenda">
+          <caption class="sr-only">Horários dos cultos</caption>
+          <thead class="sr-only">
+            <tr><th scope="col">Dia</th><th scope="col">Culto</th><th scope="col">Horário</th></tr>
+          </thead>
+          <tbody>
+            <tr class="revelar">
+              <td class="agenda__dia">Domingo</td>
+              <th scope="row">Escola Bíblica Dominical</th>
+              <td class="agenda__hora"><time datetime="08:00">8h</time></td>
+            </tr>
+            <tr class="revelar">
+              <td class="agenda__dia">Domingo</td>
+              <th scope="row">Culto dos Departamentos</th>
+              <td class="agenda__hora"><time datetime="18:00">18h</time></td>
+            </tr>
+            <tr class="revelar">
+              <td class="agenda__dia">Terça-feira</td>
+              <th scope="row"><a href="projetos.html#discipular">DiscipuLAR</a></th>
+              <td class="agenda__hora"><time datetime="19:00">19h</time></td>
+            </tr>
+            <tr class="revelar">
+              <td class="agenda__dia">Quarta-feira</td>
+              <th scope="row">Culto de Ensino</th>
+              <td class="agenda__hora"><time datetime="19:00">19h</time></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ========== LOCALIZAÇÃO ========== -->
+    <section class="secao" id="localizacao">
+      <div class="container secao__grade">
+        <header class="secao__cabeca revelar">
+          <h2>Como chegar</h2>
+        </header>
+
+        <div class="localizacao">
+          <address class="localizacao__endereco revelar">
+            Templo sede<br>
+            Vila do V<br>
+            Porto Acre – AC
+          </address>
+          <a class="link-seta"
+             href="https://maps.app.goo.gl/wAXhnukiZabkJkb8A"
+             target="_blank" rel="noopener">
+            Abrir no Google Maps
+          </a>
+
+          <div class="localizacao__midia">
+            <figure class="localizacao__foto revelar">
+              <picture>
+                <source srcset="img/fachada.webp" type="image/webp">
+                <img src="img/fachada.jpg" width="695" height="584" loading="lazy"
+                     alt="Fachada do templo sede: prédio azul-claro com detalhes verdes, placa da Assembleia de Deus e muro azul com elementos vazados em losango.">
+              </picture>
+              <figcaption>Fachada do templo sede</figcaption>
+            </figure>
+
+            <div class="localizacao__mapa revelar">
+              <iframe
+                title="Mapa – Templo sede da Assembleia de Deus, Vila do V, Porto Acre/AC"
+                src="https://www.google.com/maps?q=-9.6805472,-67.7439315&z=16&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTATO ========== -->
+    <section class="secao secao--borda" id="contato">
+      <div class="container secao__grade">
+        <header class="secao__cabeca revelar">
+          <h2>Contato</h2>
+          <p>Quer um pedido de oração, uma visita ou só tirar uma dúvida? Fale com a gente.</p>
+        </header>
+
+        <dl class="contatos">
+          <div class="revelar">
+            <dt>WhatsApp</dt>
+            <dd class="a-definir">(68) 9 0000-0000</dd>
+          </div>
+          <div class="revelar">
+            <dt>Instagram</dt>
+            <dd><a href="https://www.instagram.com/adprojetohumaita/" target="_blank" rel="noopener">@adprojetohumaita</a></dd>
+          </div>
+          <div class="revelar">
+            <dt>Pedidos de oração</dt>
+            <dd>Envie pelo WhatsApp da igreja.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== RODAPÉ ========== -->
+  <footer class="rodape">
+    <div class="container rodape__grade">
+      <p class="rodape__nome">
+        <img src="img/logo-pequena.webp" alt="" width="48" height="48">
+        <span>Igreja Evangélica Assembleia de Deus<br>Projeto Humaitá · IEADEPH</span>
+      </p>
+      <p>Pastor presidente<br>Maurílio Borges</p>
+      <p>Vila do V<br>Porto Acre, Acre</p>
+      <p class="rodape__copy">© <span id="ano"></span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

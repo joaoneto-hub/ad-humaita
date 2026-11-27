@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projetos | Assembleia de Deus no Humaitá</title>
+  <meta name="description" content="Projetos da Assembleia de Deus no Humaitá: Retiro Espiritual e DiscipuLAR. Vila do V, Porto Acre – Acre.">
+
+  <!-- Aplica o tema salvo antes de renderizar (evita "piscar" ao carregar) -->
+  <script>
+    (function () {
+      var salvo = localStorage.getItem('tema');
+      var tema = salvo || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro');
+      document.documentElement.setAttribute('data-tema', tema);
+      // Liga as animações de entrada (desligadas para quem prefere menos movimento)
+      if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.classList.add('animar');
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+</head>
+<body>
+
+  <!-- ========== CABEÇALHO ========== -->
+  <header class="cabecalho">
+    <div class="container cabecalho__conteudo">
+      <a href="index.html" class="marca">
+        <img class="marca__logo" src="img/logo-pequena.webp" alt="" width="44" height="44">
+        <span class="marca__nome">Assembleia de Deus<br>no Humaitá</span>
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <a href="index.html#sobre">A igreja</a>
+        <a href="index.html#cultos">Cultos</a>
+        <a href="projetos.html" class="ativo" aria-current="page">Projetos</a>
+        <a href="index.html#localizacao">Como chegar</a>
+        <a href="index.html#contato">Contato</a>
+      </nav>
+
+      <div class="cabecalho__acoes">
+        <button class="botao-tema" id="botaoTema" type="button" aria-label="Alternar modo claro/escuro">
+          <svg class="icone-sol" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>
+          <svg class="icone-lua" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="botao-menu" id="botaoMenu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== TOPO DA PÁGINA ========== -->
+    <section class="topo-pagina">
+      <div class="container">
+        <h1>Projetos</h1>
+        <p class="topo-pagina__lead">
+          Além dos cultos, a igreja mantém dois projetos para cuidar de perto
+          das pessoas.
+        </p>
+        <nav class="topo-pagina__indice" aria-label="Projetos nesta página">
+          <a href="#retiro" class="link-seta">Retiro Espiritual</a>
+          <a href="#discipular" class="link-seta">DiscipuLAR</a>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ========== RETIRO ESPIRITUAL ========== -->
+    <section class="secao" id="retiro">
+      <div class="container secao__grade">
+        <header class="secao__cabeca revelar">
+          <h2>Retiro Espiritual</h2>
+        </header>
+
+        <div class="projeto">
+          <p class="projeto__abre revelar">
+            Um projeto para transformar a vida das pessoas, tanto de quem já é
+            evangélico quanto de quem está desviado.
+          </p>
+
+          <!-- Carrossel: para trocar as fotos, edite os <figure> abaixo (arquivos em img/retiro/) -->
+          <div class="carrossel revelar" data-carrossel role="region" aria-roledescription="carrossel"
+               aria-label="Fotos da recepção do Retiro Espiritual">
+            <div class="carrossel__trilho" data-trilho tabindex="0">
+              <figure class="carrossel__slide" aria-roledescription="slide" aria-label="1 de 6">
+                <img src="img/retiro/retiro-01.webp" srcset="img/retiro/retiro-01-800.webp 800w, img/retiro/retiro-01.webp 1600w" sizes="(max-width: 900px) calc(100vw - 3rem), 810px" width="1600" height="1200"
+                     alt="Salão lotado de participantes de camiseta verde com as mãos levantadas em adoração.">
+              </figure>
+              <figure class="carrossel__slide" aria-roledescription="slide" aria-label="2 de 6">
+                <img src="img/retiro/retiro-02.webp" srcset="img/retiro/retiro-02-800.webp 800w, img/retiro/retiro-02.webp 1600w" sizes="(max-width: 900px) calc(100vw - 3rem), 810px" width="1600" height="1200" loading="lazy"
+                     alt="Participantes de camiseta verde aplaudindo, enquanto um homem fala à frente do salão.">
+              </figure>
+              <figure class="carrossel__slide" aria-roledescription="slide" aria-label="3 de 6">
+                <img src="img/retiro/retiro-03.webp" srcset="img/retiro/retiro-03-800.webp 800w, img/retiro/retiro-03.webp 1600w" sizes="(max-width: 900px) calc(100vw - 3rem), 810px" width="1600" height="1200" loading="lazy"
+                     alt="Igreja cheia durante a recepção, com o grupo de camiseta verde à frente, de pé, louvando.">
+              </figure>
+              <figure class="carrossel__slide" aria-roledescription="slide" aria-label="4 de 6">
+                <img src="img/retiro/retiro-04.webp" srcset="img/retiro/retiro-04-800.webp 800w, img/retiro/retiro-04.webp 1600w" sizes="(max-width: 900px) calc(100vw - 3rem), 810px" width="1600" height="1200" loading="lazy"
+                     alt="Grupo de camiseta laranja de pé no salão da igreja durante o louvor.">
+              </figure>
+              <figure class="carrossel__slide" aria-roledescription="slide" aria-label="5 de 6">
+                <img src="img/retiro/retiro-05.webp" srcset="img/retiro/retiro-05-800.webp 800w, img/retiro/retiro-05.webp 1600w" sizes="(max-width: 900px) calc(100vw - 3rem), 810px" width="1600" height="1200" loading="lazy"
+                     alt="Participantes de camiseta laranja adorando de olhos fechados no salão lotado.">
+              </figure>
+              <figure class="carrossel__slide" aria-roledescription="slide" aria-label="6 de 6">
+                <img src="img/retiro/retiro-06.webp" srcset="img/retiro/retiro-06-800.webp 800w, img/retiro/retiro-06.webp 1600w" sizes="(max-width: 900px) calc(100vw - 3rem), 810px" width="1600" height="1200" loading="lazy"
+                     alt="Multidão de camiseta laranja com as mãos levantadas, vista de perto do púlpito.">
+              </figure>
+            </div>
+
+            <div class="carrossel__rodape">
+              <p class="carrossel__legenda">
+                Recepção do Retiro Espiritual
+                <span class="carrossel__contador"><span data-atual>1</span> / <span data-total>6</span></span>
+              </p>
+              <div class="carrossel__botoes">
+                <button type="button" class="carrossel__botao" data-pausar aria-label="Pausar a troca automática">Pausar</button>
+                <button type="button" class="carrossel__botao carrossel__botao--seta" data-anterior aria-label="Foto anterior">←</button>
+                <button type="button" class="carrossel__botao carrossel__botao--seta" data-proxima aria-label="Próxima foto">→</button>
+              </div>
+            </div>
+          </div>
+
+          <dl class="ficha">
+            <div class="revelar">
+              <dt>Para quem</dt>
+              <dd>Evangélicos e pessoas desviadas</dd>
+            </div>
+            <div class="revelar">
+              <dt>Próxima edição</dt>
+              <dd>Ainda será marcada</dd>
+            </div>
+            <div class="revelar">
+              <dt>Como participar</dt>
+              <dd>Fale com a gente pelo Instagram
+                <a href="https://www.instagram.com/adprojetohumaita/" target="_blank" rel="noopener">@adprojetohumaita</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== DISCIPULAR ========== -->
+    <section class="secao secao--tinta" id="discipular">
+      <div class="container secao__grade">
+        <header class="secao__cabeca revelar">
+          <h2>DiscipuLAR</h2>
+        </header>
+
+        <div class="projeto">
+          <p class="projeto__abre revelar">
+            Um projeto que cuida das pessoas no lar.
+          </p>
+
+          <dl class="ficha">
+            <div class="revelar">
+              <dt>Quando</dt>
+              <dd>Toda terça-feira, às 19h</dd>
+            </div>
+            <div class="revelar">
+              <dt>Como participar</dt>
+              <dd>Fale com a gente pelo Instagram
+                <a href="https://www.instagram.com/adprojetohumaita/" target="_blank" rel="noopener">@adprojetohumaita</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== RODAPÉ ========== -->
+  <footer class="rodape">
+    <div class="container rodape__grade">
+      <p class="rodape__nome">
+        <img src="img/logo-pequena.webp" alt="" width="48" height="48">
+        <span>Igreja Evangélica Assembleia de Deus<br>Projeto Humaitá · IEADEPH</span>
+      </p>
+      <p>Pastor presidente<br>Maurílio Borges</p>
+      <p>Vila do V<br>Porto Acre, Acre</p>
+      <p class="rodape__copy">© <span id="ano"></span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
